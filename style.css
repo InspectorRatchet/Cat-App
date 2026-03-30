@@ -1,0 +1,92 @@
+body {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    height: 100vh;
+    flex-direction: column;
+    background: linear-gradient(135deg, #2c3e50, #bdc3c7);
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+    padding: 10px;
+    overflow: auto;
+    user-select: none;
+  }
+
+#details-container {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+
+  
+ #catPic {
+   border-radius: 5px;
+    max-width: 300px;
+    height: auto;
+    margin-right: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.7); 
+  }
+
+  #breedBio {
+    max-width: 400px;
+    color: #ffffff;
+} 
+
+  h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: -80px;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+
+  #breed_selector{
+    margin: 15px;
+    width: 100%;
+    max-width: 300px;
+    color: #000;
+    border: none;
+    border-radius: 3px;
+    padding: 3px;
+  }
+
+  @media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    #breed_selector {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    #details-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #catPic {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    #breed_selector {
+        width: 100%;
+        max-width: 150px;
+    }
+}
